@@ -1,6 +1,6 @@
 #EXTM3U url-tvg="https://iptvx.one/EPG,http://epg.one/epg2.xml.gz,https://github.com/matthuisman/i.mjh.nz/raw/master/SamsungTVPlus/us.xml.gz,https://str-01.sunset-media.org/epg.xml"
 
-#EXTINF:-1 group-title="🍁Обновлен 30.11"
+#EXTINF:-1 group-title="❄️Обновлен 01.12"
 
 
 
@@ -145,37 +145,37 @@ http://tv.ttk.mx:9116
 #EXTINF:-1 group-title="Спорткомплекс 🏆",Футбол
 http://tv.ttk.mx:9065
 #EXTINF:-1 group-title="Спорткомплекс 🏆",Матч ТВ HD
-http://arbiter.bolshoe.tv/?path=abr2/match_tv_hd/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTEvMzAvMjAyNiA3OjU1OjA0IEFNJmhhc2hfdmFsdWU9RGgzbVRIeVlXeVdqajZQK0s5NlJZdz09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+http://arbiter.bolshoe.tv/?path=abr2/match_tv_hd/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMS8yMDI2IDg6MDA6MTIgQU0maGFzaF92YWx1ZT02MVZvQU9xYjc0QjJ5VGxIK2szaGVRPT0mdmFsaWRtaW51dGVzPTcyMCZpZD03Nzc=
 #EXTINF:-1 group-title="Спорткомплекс 🏆",Матч ТВ
-http://95.181.17.26/dvr02/sd2/sport/chunks.m3u8?&wmsAuthSign=c2VydmVyX3RpbWU9MTEvMzAvMjAyNiA3OjU1OjA0IEFNJmhhc2hfdmFsdWU9RGgzbVRIeVlXeVdqajZQK0s5NlJZdz09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+http://95.181.17.26/dvr02/sd2/sport/chunks.m3u8?&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMS8yMDI2IDg6MDA6MTIgQU0maGFzaF92YWx1ZT02MVZvQU9xYjc0QjJ5VGxIK2szaGVRPT0mdmFsaWRtaW51dGVzPTcyMCZpZD03Nzc=
 #EXTINF:-1 group-title="Спорткомплекс 🏆",Матч! Футбол 1 HD
-http://95.181.17.6/7nvenc/NTVplusfut1HD/71/fhd/chunks.m3u8?&wmsAuthSign=c2VydmVyX3RpbWU9MTEvMzAvMjAyNiA3OjU1OjA0IEFNJmhhc2hfdmFsdWU9RGgzbVRIeVlXeVdqajZQK0s5NlJZdz09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+http://95.181.17.6/7nvenc/NTVplusfut1HD/71/fhd/chunks.m3u8?&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMS8yMDI2IDg6MDA6MTIgQU0maGFzaF92YWx1ZT02MVZvQU9xYjc0QjJ5VGxIK2szaGVRPT0mdmFsaWRtaW51dGVzPTcyMCZpZD03Nzc=
 #EXTINF:-1 group-title="Спорткомплекс 🏆",Матч! Футбол 2 HD
-http://arbiter.bolshoe.tv/?path=abr2/NTVplusfut2HD/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTEvMzAvMjAyNiA3OjU1OjA0IEFNJmhhc2hfdmFsdWU9RGgzbVRIeVlXeVdqajZQK0s5NlJZdz09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+http://arbiter.bolshoe.tv/?path=abr2/NTVplusfut2HD/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMS8yMDI2IDg6MDA6MTIgQU0maGFzaF92YWx1ZT02MVZvQU9xYjc0QjJ5VGxIK2szaGVRPT0mdmFsaWRtaW51dGVzPTcyMCZpZD03Nzc=
 #EXTINF:-1 group-title="Спорткомплекс 🏆",Матч! Футбол 3 HD
-http://95.181.17.18/dvr01/sd2/NTVplusfut3HD/playlist.m3u8?&wmsAuthSign=c2VydmVyX3RpbWU9MTEvMzAvMjAyNiA3OjU1OjA0IEFNJmhhc2hfdmFsdWU9RGgzbVRIeVlXeVdqajZQK0s5NlJZdz09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+http://95.181.17.18/dvr01/sd2/NTVplusfut3HD/playlist.m3u8?&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMS8yMDI2IDg6MDA6MTIgQU0maGFzaF92YWx1ZT02MVZvQU9xYjc0QjJ5VGxIK2szaGVRPT0mdmFsaWRtaW51dGVzPTcyMCZpZD03Nzc=
 #EXTINF:-1 group-title="Спорткомплекс 🏆",Матч! Игра HD
-http://arbiter.bolshoe.tv/?path=abr2/sport2HD/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTEvMzAvMjAyNiA3OjU1OjA0IEFNJmhhc2hfdmFsdWU9RGgzbVRIeVlXeVdqajZQK0s5NlJZdz09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+http://arbiter.bolshoe.tv/?path=abr2/sport2HD/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMS8yMDI2IDg6MDA6MTIgQU0maGFzaF92YWx1ZT02MVZvQU9xYjc0QjJ5VGxIK2szaGVRPT0mdmFsaWRtaW51dGVzPTcyMCZpZD03Nzc=
 #EXTINF:-1 group-title="Спорткомплекс 🏆",Матч! Боец
-http://arbiter.bolshoe.tv/?path=abr1/boets/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTEvMzAvMjAyNiA3OjU1OjA0IEFNJmhhc2hfdmFsdWU9RGgzbVRIeVlXeVdqajZQK0s5NlJZdz09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+http://arbiter.bolshoe.tv/?path=abr1/boets/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMS8yMDI2IDg6MDA6MTIgQU0maGFzaF92YWx1ZT02MVZvQU9xYjc0QjJ5VGxIK2szaGVRPT0mdmFsaWRtaW51dGVzPTcyMCZpZD03Nzc=
 #EXTINF:-1 group-title="Спорткомплекс 🏆",Матч Премьер HD
-http://95.181.17.26/dvr01/hd1/NashFutHD/chunks.m3u8?&&wmsAuthSign=c2VydmVyX3RpbWU9MTEvMzAvMjAyNiA3OjU1OjA0IEFNJmhhc2hfdmFsdWU9RGgzbVRIeVlXeVdqajZQK0s5NlJZdz09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+http://95.181.17.26/dvr01/hd1/NashFutHD/chunks.m3u8?&&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMS8yMDI2IDg6MDA6MTIgQU0maGFzaF92YWx1ZT02MVZvQU9xYjc0QjJ5VGxIK2szaGVRPT0mdmFsaWRtaW51dGVzPTcyMCZpZD03Nzc=
 #EXTINF:-1 group-title="Спорткомплекс 🏆",Матч! Арена HD
-http://95.181.17.26/dvr02/hd1/sport1HD/playlist.m3u8?&wmsAuthSign=c2VydmVyX3RpbWU9MTEvMzAvMjAyNiA3OjU1OjA0IEFNJmhhc2hfdmFsdWU9RGgzbVRIeVlXeVdqajZQK0s5NlJZdz09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+http://95.181.17.26/dvr02/hd1/sport1HD/playlist.m3u8?&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMS8yMDI2IDg6MDA6MTIgQU0maGFzaF92YWx1ZT02MVZvQU9xYjc0QjJ5VGxIK2szaGVRPT0mdmFsaWRtaW51dGVzPTcyMCZpZD03Nzc=
 #EXTINF:-1 group-title="Спорткомплекс 🏆",Матч! Страна HD
-http://95.181.17.18/dvr01/sd2/ntvsport/playlist.m3u8?&wmsAuthSign=c2VydmVyX3RpbWU9MTEvMzAvMjAyNiA3OjU1OjA0IEFNJmhhc2hfdmFsdWU9RGgzbVRIeVlXeVdqajZQK0s5NlJZdz09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+http://95.181.17.18/dvr01/sd2/ntvsport/playlist.m3u8?&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMS8yMDI2IDg6MDA6MTIgQU0maGFzaF92YWx1ZT02MVZvQU9xYjc0QjJ5VGxIK2szaGVRPT0mdmFsaWRtaW51dGVzPTcyMCZpZD03Nzc=
 #EXTINF:-1 group-title="Спорткомплекс 🏆",KHL
-http://arbiter.bolshoe.tv/?path=streaming/khl/71/tvrec/playlist.m3u8&&wmsAuthSign=c2VydmVyX3RpbWU9MTEvMzAvMjAyNiA3OjU1OjA0IEFNJmhhc2hfdmFsdWU9RGgzbVRIeVlXeVdqajZQK0s5NlJZdz09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+http://arbiter.bolshoe.tv/?path=streaming/khl/71/tvrec/playlist.m3u8&&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMS8yMDI2IDg6MDA6MTIgQU0maGFzaF92YWx1ZT02MVZvQU9xYjc0QjJ5VGxIK2szaGVRPT0mdmFsaWRtaW51dGVzPTcyMCZpZD03Nzc=
 #EXTINF:-1 group-title="Спорткомплекс 🏆",KHL Prime
-http://arbiter.bolshoe.tv/?path=abr2/khlHD/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTEvMzAvMjAyNiA3OjU1OjA0IEFNJmhhc2hfdmFsdWU9RGgzbVRIeVlXeVdqajZQK0s5NlJZdz09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+http://arbiter.bolshoe.tv/?path=abr2/khlHD/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMS8yMDI2IDg6MDA6MTIgQU0maGFzaF92YWx1ZT02MVZvQU9xYjc0QjJ5VGxIK2szaGVRPT0mdmFsaWRtaW51dGVzPTcyMCZpZD03Nzc=
 #EXTINF:-1 group-title="Спорткомплекс 🏆",Viasat Sport
-http://arbiter.bolshoe.tv/?path=streaming/viasat_sport/71/tvrec/playlist.m3u8&&wmsAuthSign=c2VydmVyX3RpbWU9MTEvMzAvMjAyNiA3OjU1OjA0IEFNJmhhc2hfdmFsdWU9RGgzbVRIeVlXeVdqajZQK0s5NlJZdz09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+http://arbiter.bolshoe.tv/?path=streaming/viasat_sport/71/tvrec/playlist.m3u8&&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMS8yMDI2IDg6MDA6MTIgQU0maGFzaF92YWx1ZT02MVZvQU9xYjc0QjJ5VGxIK2szaGVRPT0mdmFsaWRtaW51dGVzPTcyMCZpZD03Nzc=
 #EXTINF:-1 group-title="Спорткомплекс 🏆",MMA-TV
-http://arbiter.bolshoe.tv/?path=abr2/sethd/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTEvMzAvMjAyNiA3OjU1OjA0IEFNJmhhc2hfdmFsdWU9RGgzbVRIeVlXeVdqajZQK0s5NlJZdz09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+http://arbiter.bolshoe.tv/?path=abr2/sethd/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMS8yMDI2IDg6MDA6MTIgQU0maGFzaF92YWx1ZT02MVZvQU9xYjc0QjJ5VGxIK2szaGVRPT0mdmFsaWRtaW51dGVzPTcyMCZpZD03Nzc=
 #EXTINF:-1 group-title="Спорткомплекс 🏆",Телеканал Футбол
-http://arbiter.bolshoe.tv/?path=abr1/futbol/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTEvMzAvMjAyNiA3OjU1OjA0IEFNJmhhc2hfdmFsdWU9RGgzbVRIeVlXeVdqajZQK0s5NlJZdz09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+http://arbiter.bolshoe.tv/?path=abr1/futbol/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMS8yMDI2IDg6MDA6MTIgQU0maGFzaF92YWx1ZT02MVZvQU9xYjc0QjJ5VGxIK2szaGVRPT0mdmFsaWRtaW51dGVzPTcyMCZpZD03Nzc=
 #EXTINF:-1 group-title="Спорткомплекс 🏆",Viasat Sport HD
-http://arbiter.bolshoe.tv/?path=abr2/viasat_sport_hd/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTEvMzAvMjAyNiA3OjU1OjA0IEFNJmhhc2hfdmFsdWU9RGgzbVRIeVlXeVdqajZQK0s5NlJZdz09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+http://arbiter.bolshoe.tv/?path=abr2/viasat_sport_hd/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMS8yMDI2IDg6MDA6MTIgQU0maGFzaF92YWx1ZT02MVZvQU9xYjc0QjJ5VGxIK2szaGVRPT0mdmFsaWRtaW51dGVzPTcyMCZpZD03Nzc=
 #EXTINF:-1 group-title="Спорткомплекс 🏆" ,1TV Sport
 https://tv.cdn.xsg.ge/gpb-2tv/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 group-title="Спорткомплекс 🏆" ,DiviSport
@@ -451,293 +451,293 @@ https://live.antenna-tv.com/aziatskie-boeviki/index.m3u8
 
 
 
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Первый канал HD
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Первый канал HD
 https://stream3.cinerama.uz/1214/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Первый канал
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Первый канал
 https://stream8.cinerama.uz/1019/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",НТВ
+#EXTINF:-1 group-title="Turon Media 🇷🇺",НТВ
 https://stream8.cinerama.uz/1023/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Россия К
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Россия К
 https://stream8.cinerama.uz/1048/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Россия 24
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Россия 24
 https://stream8.cinerama.uz/1021/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Россия 1
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Россия 1
 https://stream8.cinerama.uz/1020/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Техно 24
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Техно 24
 https://stream8.cinerama.uz/1037/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Приключения
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Приключения
 https://stream8.cinerama.uz/1420/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Первый Космический
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Первый Космический
 https://stream8.cinerama.uz/1415/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Охотник и Рыболов HD
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Охотник и Рыболов HD
 https://stream8.cinerama.uz/1413/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Дикая охота HD
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Дикая охота HD
 https://stream8.cinerama.uz/1412/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Дикий
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Дикий
 https://stream3.cinerama.uz/1230/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Охота и Рыбалка
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Охота и Рыбалка
 https://stream8.cinerama.uz/1038/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Наша Сибирь
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Наша Сибирь
 https://stream8.cinerama.uz/1424/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Наука
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Наука
 https://stream8.cinerama.uz/1248/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Моя Планета
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Моя Планета
 https://stream8.cinerama.uz/1247/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Живая Природа HD
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Живая Природа HD
 https://stream8.cinerama.uz/1411/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Глазами Туриста
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Глазами Туриста
 https://stream8.cinerama.uz/1423/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Вопросы и Ответы
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Вопросы и Ответы
 https://stream8.cinerama.uz/1429/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",В Мире Животных
+#EXTINF:-1 group-title="Turon Media 🇷🇺",В Мире Животных
 https://stream8.cinerama.uz/1404/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Viasat Nature
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Viasat Nature
 https://stream8.cinerama.uz/1228/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Viasat History
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Viasat History
 https://stream8.cinerama.uz/1046/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Viasat Explore
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Viasat Explore
 https://stream8.cinerama.uz/1045/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",NAT GEO WILD
+#EXTINF:-1 group-title="Turon Media 🇷🇺",NAT GEO WILD
 https://stream8.cinerama.uz/1042/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Animal Planet
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Animal Planet
 https://stream8.cinerama.uz/1043/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",National Geographic
+#EXTINF:-1 group-title="Turon Media 🇷🇺",National Geographic
 https://stream8.cinerama.uz/1041/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Discovery Science
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Discovery Science
 https://stream8.cinerama.uz/1040/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Insight TV HD
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Insight TV HD
 https://stream8.cinerama.uz/1416/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Точка РФ
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Точка РФ
 https://stream8.cinerama.uz/1222/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",История
+#EXTINF:-1 group-title="Turon Media 🇷🇺",История
 https://stream8.cinerama.uz/1266/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Живая Планета
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Живая Планета
 https://stream8.cinerama.uz/1250/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Усадьба
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Усадьба
 https://stream8.cinerama.uz/1427/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Точка Отрыва
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Точка Отрыва
 https://stream8.cinerama.uz/1031/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",ТВЦ
+#EXTINF:-1 group-title="Turon Media 🇷🇺",ТВЦ
 https://stream8.cinerama.uz/1025/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Сарафан
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Сарафан
 https://stream8.cinerama.uz/1249/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Ретро
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Ретро
 https://stream8.cinerama.uz/1047/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Мир 24
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Мир 24
 https://stream8.cinerama.uz/1219/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Мир
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Мир
 https://stream8.cinerama.uz/1218/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Кухня ТВ
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Кухня ТВ
 https://stream8.cinerama.uz/1236/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Кинопоказ
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Кинопоказ
 https://stream8.cinerama.uz/1057/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Наше Новое Кино
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Наше Новое Кино
 https://stream8.cinerama.uz/1051/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Родное Кино
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Родное Кино
 https://stream8.cinerama.uz/1052/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Кинохит
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Кинохит
 https://stream8.cinerama.uz/1055/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Киносерия
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Киносерия
 https://stream8.cinerama.uz/1235/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Киносемья
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Киносемья
 https://stream8.cinerama.uz/1234/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Киносвидание
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Киносвидание
 https://stream8.cinerama.uz/1203/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Мужское кино
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Мужское кино
 https://stream8.cinerama.uz/1237/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Кинопремьера
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Кинопремьера
 https://stream8.cinerama.uz/1207/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Киномикс
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Киномикс
 https://stream8.cinerama.uz/1233/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Кинокомедия
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Кинокомедия
 https://stream8.cinerama.uz/1232/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Индийское Кино
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Индийское Кино
 https://stream8.cinerama.uz/1060/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Капитан Фантастика HD
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Капитан Фантастика HD
 https://stream8.cinerama.uz/1406/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",VIP Serial
+#EXTINF:-1 group-title="Turon Media 🇷🇺",VIP Serial
 https://stream8.cinerama.uz/1224/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",VIP Comedy
+#EXTINF:-1 group-title="Turon Media 🇷🇺",VIP Comedy
 https://stream8.cinerama.uz/1061/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",VIP Premiere
+#EXTINF:-1 group-title="Turon Media 🇷🇺",VIP Premiere
 https://stream8.cinerama.uz/1056/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",TV1000
+#EXTINF:-1 group-title="Turon Media 🇷🇺",TV1000
 https://stream8.cinerama.uz/1058/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",TV1000 Русское Кино
+#EXTINF:-1 group-title="Turon Media 🇷🇺",TV1000 Русское Кино
 https://stream8.cinerama.uz/1059/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",TV1000 ACTION HD
+#EXTINF:-1 group-title="Turon Media 🇷🇺",TV1000 ACTION HD
 https://stream8.cinerama.uz/1225/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Bollywood
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Bollywood
 https://stream8.cinerama.uz/1444/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Hollywood
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Hollywood
 https://stream8.cinerama.uz/1443/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Зоопарк
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Зоопарк
 https://stream8.cinerama.uz/1417/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Здоровое ТВ
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Здоровое ТВ
 https://stream8.cinerama.uz/1428/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Звезда
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Звезда
 https://stream8.cinerama.uz/1050/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Живи Активно HD
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Живи Активно HD
 https://stream8.cinerama.uz/1405/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Живи
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Живи
 https://stream8.cinerama.uz/1419/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Драйв
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Драйв
 https://stream8.cinerama.uz/1421/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Дорама
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Дорама
 https://stream8.cinerama.uz/1273/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Домашние Животные
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Домашние Животные
 https://stream8.cinerama.uz/1426/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Дом Кино
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Дом Кино
 https://stream8.cinerama.uz/1054/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Доктор
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Доктор
 https://stream8.cinerama.uz/1409/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Арсенал HD
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Арсенал HD
 https://stream8.cinerama.uz/1414/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Авто Плюс
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Авто Плюс
 https://stream8.cinerama.uz/1036/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Авто 24
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Авто 24
 https://stream8.cinerama.uz/1430/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Казахстан 24
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Казахстан 24
 https://stream8.cinerama.uz/1408/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Zor TV HD
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Zor TV HD
 https://stream8.cinerama.uz/1016/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Yoshlar
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Yoshlar
 https://stream8.cinerama.uz/1002/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Uzbekiston
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Uzbekiston
 https://stream8.cinerama.uz/1001/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Turan TV
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Turan TV
 https://stream8.cinerama.uz/1261/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",TRT Muzik
+#EXTINF:-1 group-title="Turon Media 🇷🇺",TRT Muzik
 https://stream8.cinerama.uz/1208/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",TRT Haber
+#EXTINF:-1 group-title="Turon Media 🇷🇺",TRT Haber
 https://stream8.cinerama.uz/1257/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",TRT Avaz
+#EXTINF:-1 group-title="Turon Media 🇷🇺",TRT Avaz
 https://stream8.cinerama.uz/1258/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Toshkent
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Toshkent
 https://stream8.cinerama.uz/1003/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Taraqqiyot TV UZ
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Taraqqiyot TV UZ
 https://stream8.cinerama.uz/1204/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Sevimili UZ
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Sevimili UZ
 https://stream8.cinerama.uz/1017/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Renessans TV UZ
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Renessans TV UZ
 https://stream8.cinerama.uz/1221/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Qasaqstan
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Qasaqstan
 https://stream8.cinerama.uz/1431/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Ozbekiston Tarixi HD UZ
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Ozbekiston Tarixi HD UZ
 https://stream8.cinerama.uz/1209/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Uzbekistan 24
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Uzbekistan 24
 https://stream8.cinerama.uz/1011/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Nurafshon TV UZ
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Nurafshon TV UZ
 https://stream8.cinerama.uz/1220/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Ntv UZ
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Ntv UZ
 https://stream8.cinerama.uz/1284/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Navo
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Navo
 https://stream8.cinerama.uz/1008/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",NHK World Japan
+#EXTINF:-1 group-title="Turon Media 🇷🇺",NHK World Japan
 https://stream8.cinerama.uz/1449/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Myday TV
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Myday TV
 https://stream8.cinerama.uz/1265/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",My5 UZ
+#EXTINF:-1 group-title="Turon Media 🇷🇺",My5 UZ
 https://stream8.cinerama.uz/1217/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Milliy TV UZ
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Milliy TV UZ
 https://stream8.cinerama.uz/1014/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Mening Yurtim FHD UZ
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Mening Yurtim FHD UZ
 https://stream8.cinerama.uz/1012/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Mahalla
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Mahalla
 https://stream8.cinerama.uz/1013/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Madaniyat va marifat
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Madaniyat va marifat
 https://stream8.cinerama.uz/1005/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Lux TV
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Lux TV
 https://stream8.cinerama.uz/1210/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Kinoteatr
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Kinoteatr
 https://stream8.cinerama.uz/1009/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",KBS WORLD
+#EXTINF:-1 group-title="Turon Media 🇷🇺",KBS WORLD
 https://stream8.cinerama.uz/1448/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Istiqlol TV
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Istiqlol TV
 https://stream8.cinerama.uz/1283/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",France 24
+#EXTINF:-1 group-title="Turon Media 🇷🇺",France 24
 https://stream8.cinerama.uz/1241/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Fox News
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Fox News
 https://stream8.cinerama.uz/1252/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Foreign Languages UZ
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Foreign Languages UZ
 https://stream8.cinerama.uz/1010/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Fashion TV
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Fashion TV
 https://stream8.cinerama.uz/1053/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Euronews
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Euronews
 https://stream8.cinerama.uz/1024/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",English Club
+#EXTINF:-1 group-title="Turon Media 🇷🇺",English Club
 https://stream8.cinerama.uz/1442/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Dunyo bo`ylab UZ
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Dunyo bo`ylab UZ
 https://stream8.cinerama.uz/1006/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",CNN
+#EXTINF:-1 group-title="Turon Media 🇷🇺",CNN
 https://stream8.cinerama.uz/1259/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Cinema
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Cinema
 https://stream8.cinerama.uz/1227/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",CGTN
+#EXTINF:-1 group-title="Turon Media 🇷🇺",CGTN
 https://stream8.cinerama.uz/1253/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Bolajon
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Bolajon
 https://stream8.cinerama.uz/1007/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Bloomberg
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Bloomberg
 https://stream8.cinerama.uz/1255/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Biz Cinema UZ
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Biz Cinema UZ
 https://stream8.cinerama.uz/1213/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",BizTV HD UZ
+#EXTINF:-1 group-title="Turon Media 🇷🇺",BizTV HD UZ
 https://stream8.cinerama.uz/1211/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",BBC WORLD
+#EXTINF:-1 group-title="Turon Media 🇷🇺",BBC WORLD
 https://stream8.cinerama.uz/1251/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Aqlvoy TV UZ
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Aqlvoy TV UZ
 https://stream8.cinerama.uz/1205/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",8 Канал
+#EXTINF:-1 group-title="Turon Media 🇷🇺",8 Канал
 https://stream8.cinerama.uz/1262/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",365 Дней HD
+#EXTINF:-1 group-title="Turon Media 🇷🇺",365 Дней HD
 https://stream8.cinerama.uz/1242/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Duck TV
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Duck TV
 https://stream8.cinerama.uz/1271/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Рыжий
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Рыжий
 https://stream8.cinerama.uz/1407/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Мама
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Мама
 https://stream8.cinerama.uz/1244/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Уникум
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Уникум
 https://stream8.cinerama.uz/1033/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Карусель
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Карусель
 https://stream8.cinerama.uz/1034/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Da Vinci
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Da Vinci
 https://stream8.cinerama.uz/1231/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Мультиландия
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Мультиландия
 https://stream8.cinerama.uz/1440/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Смайл ТВ
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Смайл ТВ
 https://stream8.cinerama.uz/1425/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Мульт
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Мульт
 https://stream8.cinerama.uz/1246/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",В Гостях У Сказки
+#EXTINF:-1 group-title="Turon Media 🇷🇺",В Гостях У Сказки
 https://stream8.cinerama.uz/1270/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Nick Jr
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Nick Jr
 https://stream8.cinerama.uz/1501/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Nickelodeon
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Nickelodeon
 https://stream8.cinerama.uz/1500/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Tiji
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Tiji
 https://stream8.cinerama.uz/1441/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Gulli Girl
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Gulli Girl
 https://stream8.cinerama.uz/1445/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Музыка Первого
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Музыка Первого
 https://stream8.cinerama.uz/1201/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Ля-Минор
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Ля-Минор
 https://stream8.cinerama.uz/1238/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",СТВ  Музыка HD
+#EXTINF:-1 group-title="Turon Media 🇷🇺",СТВ  Музыка HD
 https://stream8.cinerama.uz/1018/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",ТНТ Music
+#EXTINF:-1 group-title="Turon Media 🇷🇺",ТНТ Music
 https://stream8.cinerama.uz/1272/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",МузТВ
+#EXTINF:-1 group-title="Turon Media 🇷🇺",МузТВ
 https://stream8.cinerama.uz/1200/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Муз ТВ UZ
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Муз ТВ UZ
 https://stream8.cinerama.uz/1063/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",RU.TV
+#EXTINF:-1 group-title="Turon Media 🇷🇺",RU.TV
 https://stream8.cinerama.uz/1202/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Globus Music
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Globus Music
 https://stream8.cinerama.uz/1245/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",Biz Music HD UZ
+#EXTINF:-1 group-title="Turon Media 🇷🇺",Biz Music HD UZ
 https://stream8.cinerama.uz/1212/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media   🇷🇺",1HD
+#EXTINF:-1 group-title="Turon Media 🇷🇺",1HD
 https://stream8.cinerama.uz/1267/tracks-v1a1/mono.m3u8
 
 
@@ -1998,15 +1998,13 @@ http://176.126.166.43:1935/live/312kino/playlist.m3u8
 #EXTINF:-1 tvg-id="312TV.kg@SD" tvg-logo="https://i.ibb.co/S6sZvqk/iLSGi6c.png" group-title="Фильмовые 📽️",312 ТВ
 http://176.126.166.43:1935/live/312musik/playlist.m3u8
 #EXTINF:-1 tvg-id="kinouzhas" tvg-logo="https://epg.iptvx.one/picons/kinouzhas.png" group-title="Фильмовые 📽️",Киноужас
+http://s7.merlive.am/Kinoujas/index.m3u8
 #EXTINF:-1 tvg-id="horrortv" tvg-logo="https://epg.iptvx.one/picons/horrortv.png" group-title="Фильмовые 📽️",Horror TV
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/93dc292b-cbcf-4988-ab97-94feced4c14b/manifest.m3u8
-#EXTINF:-1 tvg-id="shokiruyushchee-hd" tvg-logo="https://epg.iptvx.one/picons/shokiruyushchee-hd.png" group-title="Фильмовые 📽️",Шокирующее HD
+#EXTINF:-1 tvg-id="scream" tvg-logo="https://epg.iptvx.one/picons/scream.png" group-title="Фильмовые 📽️",Scream
+http://88.218.242.237:8001/Scream_HD
 #EXTINF:-1 tvg-id="ktk-kz" tvg-logo="https://i.imgur.com/BurrNTo.png" group-title="Фильмовые 📽️",KTK HD
 http://89.218.30.37/ktklive/live.hq/playlist.m3u8
-#EXTINF:-1 tvg-id="shot-tv" tvg-logo="https://i.imgur.com/MLSG7tA.png" group-title="Фильмовые 📽️",Shot TV
-http://hls127.freeott.top:8080/SHOT_TV/video.m3u
-#EXTINF:-1 tvg-id="bolt-ru" tvg-logo="https://epg.iptvx.one/picons/bolt.png" group-title="Фильмовые 📽️",Bolt
-http://hls127.freeott.top:8080/Bolt/video.m3u8
 #EXTINF:-1 group-title="Фильмовые 📽️",SeleCaoTV Фильмы
 http://kinowalk.hopto.org/selecaotv_live
 #EXTINF:-1 group-title="Фильмовые 📽️",SeleCaoTV Сериалы
@@ -2110,7 +2108,6 @@ https://tvoetv.space/tvoetv_humor/video.m3u8
 
 
 
-
 UFO🔭
 #EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/animal-planet-eu.png" tvg-id="animal-planet-eu" group-title="Познавательные 🔭",Animal Planet HD
 https://bl.rutube.ru/livestream/4004c8f6817b9ae1bd0d418905ae2b02/index.m3u8?s=ackFhvpyBk9PUvMc0mRKwg&e=2090404627&scheme=https
@@ -2180,47 +2177,44 @@ http://stitch.teletarget.ru/vintera/terra/index.m3u8
 
 Spirt007🔭
 #EXTINF:-1 tvg-id="rzhd-tv" tvg-logo="https://epg.iptvx.one/picons/rzhd-tv.png" group-title="Познавательные 🔭",РЖД HD
-http:\\hls.tva.cdnvideo.ru\tva\tva.sdp\playlist.m3u8
+http://hls.tva.cdnvideo.ru/tva/tvahd.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="eureka-hd" tvg-logo="https://epg.iptvx.one/picons/kosmichesky.png" group-title="Познавательные 🔭",Первый космический
-#EXTINF:-1 tvg-id="Da Vinci" tvg-logo="https://epg.iptvx.one/picons/da-vinci.png" group-title="Познавательные 🔭",Da Vinci
-http://hls127.freeott.top:8080/Da_Vinci_Learning/video.m3u8
 #EXTINF:-1 tvg-id="sovsek" tvg-logo="https://epg.iptvx.one/picons/sovsek.png" group-title="Познавательные 🔭",Совершенно Секретно
-http://hls127.freeott.top:8080/Sovershenno_Sekretno/video.m3u8
+http://s7.merlive.am/sovershennosekretno/index.m3u8
 #EXTINF:-1 tvg-id="istoria" tvg-logo="https://epg.iptvx.one/picons/istoria.png" group-title="Познавательные 🔭",История
 http://185.46.16.239:8000/Istoriya
-#EXTINF:-1 tvg-id="istoria" tvg-logo="https://epg.iptvx.one/picons/istoria.png" group-title="Познавательные 🔭",История*
 #EXTINF:-1 tvg-id="RTG" tvg-logo="https://epg.iptvx.one/picons/rtg-tv.png" group-title="Познавательные 🔭",RTG TV
-http://stream.mcquack.net/164/index.m3u8
+http://178.124.153.123:44400/rtg
 #EXTINF:-1 tvg-id="moya-planeta" tvg-logo="https://iptvx.one/picons/moya-planeta.png" group-title="Познавательные 🔭",Моя Планета
-http://91.226.120.120/chid210/tracks-v1a1/mono.m3u8
+http://185.46.16.239:8000/Planeta_HD
 #EXTINF:-1 tvg-id="morskoy" tvg-logo="https://epg.iptvx.one/picons/morskoy.png" group-title="Познавательные 🔭",Моя стихия
-http://stream.mcquack.net/141/index.m3u8
 #EXTINF:-1 tvg-id="nauka-20" tvg-logo="https://iptvx.one/picons/nauka-20.png" group-title="Познавательные 🔭",Наука 2.0 HD
 https://vod.tuva.ru/nauka2/index.m3u8
 #EXTINF:-1 tvg-id="v-mire-zhivotnyx-hd" tvg-logo="https://iptvx.one/picons/v-mire-zhivotnyx.png" group-title="Познавательные 🔭",В мире животных HD
 https://stream8.cinerama.uz/1404/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="arsenaltv" tvg-logo="https://iptvx.one/picons/arsenaltv.png" group-title="Познавательные 🔭",Арсенал
+http://195.64.140.147:10157/157
 #EXTINF:-1 tvg-id="365-dnej" tvg-logo="https://iptvx.one/picons/365-dnej.png" group-title="Познавательные 🔭",365 Дней ТВ
 https://stream8.cinerama.uz/1242/index.m3u8
 #EXTINF:-1 tvg-id="hd-life" tvg-logo="https://iptvx.one/picons/hdl.png" group-title="Познавательные 🔭",HD Life
 #EXTINF:-1 tvg-id="viasat-explore" tvg-logo="https://iptvx.one/picons/viasat-explore.png" group-title="Познавательные 🔭",Viasat Explore HD
-http://stream.mcquack.net/239/index.m3u8
+https://flussonic.mkpnet.ru/tv-7c57a4c3f9a896ea/video.m3u8
 #EXTINF:-1 tvg-id="viasat-history" tvg-logo="https://iptvx.one/picons/viasat-history.png" group-title="Познавательные 🔭",Viasat History HD
-http://178.124.179.122:8080/HistoryHD/index.m3u8
+http://flussonic.mkpnet.ru/tv-687ba838ca927b9a/video.m3u8
 #EXTINF:-1 tvg-id="viasat-nature" tvg-logo="https://iptvx.one/picons/viasat-nature.png" group-title="Познавательные 🔭",Viasat Nature HD
 https://stream8.cinerama.uz/1228/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="viasat-nature-history-hd" tvg-logo="http://epg.it999.ru/img2/2012.png" group-title="Познавательные 🔭",Viasat Planet HD
-http://stream.mcquack.net/240/index.m3u8
 #EXTINF:-1 tvg-id="animal-planet-eu" tvg-logo="https://iptvx.one/picons/animal-planet-eu.png" group-title="Познавательные 🔭",Animal Planet HD
+http://s7.merlive.am/animalplanet/index.m3u8
 #EXTINF:-1 tvg-id="national-geographic" tvg-logo="https://epg.iptvx.one/picons/national-geographic.png" group-title="Познавательные 🔭",National Geographic
-http://stream.mcquack.net/116/index.m3u8
 #EXTINF:-1 tvg-id="nat-geo-wild" tvg-logo="https://epg.iptvx.one/picons/nat-geo-wild.png" group-title="Познавательные 🔭",National Geographic Wild
-http://hls127.freeott.top:8080/Nat_Geo_Wild_SD/video.m3u8
+https://fs.uplink.kz/nat_geo_wild/mono.m3u8?token=onlinetv2
 #EXTINF:-1 tvg-id="big-planet" tvg-logo="https://iptvx.one/picons/big-planet.png" group-title="Познавательные 🔭",Big Planet HD
 #EXTINF:-1 tvg-id="discovery-channel" tvg-logo="https://iptvx.one/picons/discovery-channel.png" group-title="Познавательные 🔭",Discovery Channel HD
+#EXTINF:-1 tvg-id="galaxy-tv" tvg-logo="https://iptvx.one/picons/galaxy-tv.png" group-title="Познавательные 🔭",Galaxy TV
+https://livestream.galaxytv.ug/jikonkone/chunklist_w518448902.m3u8
 #EXTINF:-1 tvg-id="nano-tv" tvg-logo="https://iptvx.one/picons/nano-hd.png" group-title="Познавательные 🔭",Нано HD
-http://stream.mcquack.net/419/index.m3u8
-
+http://185.23.80.23:8080/NANO_HD/index.m3u8
 
 
 
@@ -2391,14 +2385,27 @@ https://stream8.cinerama.uz/1409/index.m3u8
 #EXTINF:-1 tvg-id="domashnie-zhivotnye" tvg-logo="http://epg.it999.ru/img2/520.png" group-title="Досуг 🎭",Домашние Животные
 https://stream8.cinerama.uz/1426/index.m3u8
 #EXTINF:-1 tvg-id="dikaya-oxota-hd" tvg-logo="http://epg.it999.ru/img2/2483.png" group-title="Досуг 🎭",Дикая Охота HD
+http://s7.merlive.am/dikayaoxota/index.m3u8
+#EXTINF:-1 tvg-id="dialogi-o-rybalke" tvg-logo="https://epg.iptvx.one/picons/dialogi-o-rybalke.png" group-title="Досуг 🎭",Диалоги о рыбалке
+http://195.64.140.147:10117/117
+#EXTINF:-1 tvg-id="dikiy" tvg-logo="http://epg.it999.ru/img2/2283.png" group-title="Досуг 🎭",Дикий HD
+http://195.64.140.147:10139/139
+#EXTINF:-1 tvg-id="eda" tvg-logo="https://iptvx.one/picons/eda.png" group-title="Досуг 🎭",Еда
+http://88.218.242.237:8001/eda
+#EXTINF:-1 tvg-id="zhivi" tvg-logo="https://epg.iptvx.one/picons/zhivi.png" group-title="Досуг 🎭",Живи
+http://195.64.140.147:10178/178
 #EXTINF:-1 tvg-id="zagorodnaya-zhizn" tvg-logo="https://iptvx.one/picons/zagorodnaya-zhizn.png" group-title="Досуг 🎭",Загородная Жизнь
 http://185.57.68.33/40/mpegts
 #EXTINF:-1 tvg-id="zagorodny" tvg-logo="http://epg.it999.ru/img2/2463.png" group-title="Досуг 🎭",Загородный HD
 https://stream8.cinerama.uz/1044/index.m3u8
 #EXTINF:-1 tvg-id="zdorovoe-tv" tvg-logo="https://iptvx.one/picons/zdorovoe-tv.png" group-title="Досуг 🎭",Здоровое ТВ
+http://flussonic.mkpnet.ru/tv-92fa9d648cab0f3f/video.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://smotret.tv/images/kulinar-tv.webp" group-title="Досуг 🎭",Kulinar TV
 https://api.alpaca.t62a.com/hls/9110/index.m3u8
-#EXTINF:-1 tvg-id="muzhskoy" tvg-logo="https://iptvx.one/picons/muzhskoy.png" group-title="Досуг 🎭",Мужской
+#EXTINF:-1 tvg-id="nasha-tema" tvg-logo="http://epg.it999.ru/img2/2433.png" group-title="Досуг 🎭",Наша Тема
+http://live-3.otcnet.ru/nashatema/index.m3u8
+#EXTINF:-1 tvg-id="otkryty-mir" tvg-logo="https://iptvx.one/picons/otkryty-mir.png" group-title="Досуг 🎭",Открытый мир
+http://v4.proofix.ru/0mir/index.m3u8
 #EXTINF:-1 tvg-id="oxota-i-rybalka" tvg-logo="https://iptvx.one/picons/oxota-i-rybalka.png" group-title="Досуг 🎭",Охота и рыбалка HD
 https://stream8.cinerama.uz/1038/index.m3u8
 #EXTINF:-1 tvg-id="oxotnik-i-rybolov" tvg-logo="https://iptvx.one/picons/oxotnik-i-rybolov.png" group-title="Досуг 🎭",Охотник и рыболов
@@ -2407,18 +2414,19 @@ https://stream8.cinerama.uz/1413/index.m3u8
 https://stream8.cinerama.uz/1420/index.m3u8
 #EXTINF:-1 tvg-id="glazami-turista" tvg-logo="https://iptvx.one/picons/glazami-turista.png" group-title="Досуг 🎭",Глазами туриста HD
 https://stream8.cinerama.uz/1423/index.m3u8
-#EXTINF:-1 tvg-id="poexali" tvg-logo="https://iptvx.one/picons/poexali.png" group-title="Досуг 🎭",Поехали!
+#EXTINF:-1 tvg-id="teleputeshestvia" tvg-logo="https://iptvx.one/picons/teleputeshestvia.png" group-title="Досуг 🎭",Телепутешествия
+#EXTINF:-1 tvg-id="kuxnia-tv" tvg-logo="https://epg.iptvx.one/picons/kuxnia-tv.png" group-title="Досуг 🎭",Кухня
+http://195.64.140.147:10037/37
 #EXTINF:-1 tvg-id="" tvg-logo="https://smotret.tv/images/kulinar-tv.webp" group-title="Досуг 🎭",Kulinar TV
-https://api.alpaca.t62a.com/hls/9110/stream0.m3u8
 #EXTINF:-1 tvg-id="tonus-tv" tvg-logo="https://iptvx.one/picons/tonus-tv.png" group-title="Досуг 🎭",Тонус
+http://194.143.148.28:8080/Mir24/mpegts
 #EXTINF:-1 tvg-id="tochka-otryva" tvg-logo="http://epg.it999.ru/img2/617.png" group-title="Досуг 🎭",Точка Отрыва
 https://stream8.cinerama.uz/1031/index.m3u8
 #EXTINF:-1 tvg-id="usadba" tvg-logo="https://iptvx.one/picons/usadba.png" group-title="Досуг 🎭",Усадьба HD
 https://stream8.cinerama.uz/1427/index.m3u8
 #EXTINF:-1 tvg-id="pervy-vegetariansky" tvg-logo="https://iptvx.one/picons/pervy-vegetariansky.png" group-title="Досуг 🎭",Первый вегетарианский
-#EXTINF:-1 tvg-id="world-fashion-channel" tvg-logo="https://iptvx.one/picons/world-fashion-channel.png" group-title="Досуг 🎭",World Fashion Channel
-http://live-3.otcnet.ru/wfcrus/index.m3u8
-
+#EXTINF:-1 tvg-id="fashion-tv" tvg-logo="https://epg.iptvx.one/picons/fashion-tv.png" group-title="Досуг 🎭",Fashiontv Russia HD
+http://fashionlive.mediacdn.ru/cdn/fashiontv/playlist.m3u8
 
 
 
