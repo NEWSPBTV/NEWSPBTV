@@ -1658,7 +1658,7 @@ http://178.134.1.158:8081/eurosport/index.m3u8
 https://stream8.cinerama.uz/1452/index.m3u8
 #EXTINF:-1 group-title="Спорт ⚽", Setanta Sports 1
 https://stream8.cinerama.uz/1263/index.m3u8
-#EXTINF:-1 group-title="Спорт ⚽", Setanta Sports 2h
+#EXTINF:-1 group-title="Спорт ⚽", Setanta Sports 2
 https://stream8.cinerama.uz/1264/index.m3u8
 #EXTINF:-1 group-title="Спорт ⚽", Старт
 https://bl.webcaster.pro/media/playlist/api_free_fd14ed34164a52d1090e4cb9db93683f/4_79276517/480p/d33bbf3e6ac7c41524eae5d1c3d9258d/4873167902.m3u8
@@ -2571,52 +2571,28 @@ https://zabava-htlive.cdn.ngenix.net/hls/CH_DISNEY_2/variant.m3u8
 https://zabava-htlive.cdn.ngenix.net/hls/CH_DISNEY_4/variant.m3u8
 #EXTINF:-1 group-title="Детские 👶" tvg-id="solnce-pl7" tvg-logo="https://ngrch.github.io/iptv/logos/solnce.png", Солнце +7
 https://zabava-htlive.cdn.ngenix.net/hls/CH_DISNEY_7/variant.m3u8
-#EXTINF:-1 group-title="Детские 👶" tvg-id="mult" tvg-logo="https://ngrch.github.io/iptv/logos/mult.png", Мульт
-https://stream8.cinerama.uz/1246/index.m3u8
 #EXTINF:-1 group-title="Детские 👶", Маша и Медведь
 https://rpn3.bozztv.com/dvrfl07/ushba79/index.m3u8
 #EXTINF:-1 group-title="Детские 👶", Мультфильмы
 https://rpn3.bozztv.com/dvrfl07/ushba80/index.m3u8
-#EXTINF:-1 group-title="Детские 👶", СТС Kids
-https://stream8.cinerama.uz/1437/index.m3u8
-#EXTINF:-1 group-title="Детские 👶", Мама
-https://stream8.cinerama.uz/1244/index.m3u8
 #EXTINF:-1 group-title="Детские 👶", Ducktv
 https://d6lk10bkdgfae.cloudfront.net/playlist.m3u8
-#EXTINF:-1 group-title="Детские 👶", NickToons
-https://stream8.cinerama.uz/1502/index.m3u8
-#EXTINF:-1 group-title="Детские 👶", Nickelodeon
-https://stream8.cinerama.uz/1500/index.m3u8
 #EXTINF:-1 group-title="Детские 👶", Смайл
-https://stream8.cinerama.uz/1425/index.m3u8
+https://bl.rutube.ru/livestream/2f052691c75d72b3ed7f3c33ea956a41/index.m3u8?s=u5w2WvxzjiE9JBeCX06rEg&e=2096976043&scheme=https
 #EXTINF:-1 group-title="Детские 👶", Cartoon Network
 https://bl.rutube.ru/livestream/d2119cfb95146b3983cf05c1fe35e66f/index.m3u8?s=SBAsUrxODR6nk6ktHKTpoQ&e=2090795468&scheme=https
 #EXTINF:-1 group-title="Детские 👶", Шаян
 http://s45177.cdn.ngenix.net/hls/CH_R03_SHAYNTV/variant.m3u8
 #EXTINF:-1 group-title="Детские 👶", Чип и Дейл
 http://194.26.229.213/chip-n-dale-rescue-rangers/index.m3u8
-#EXTINF:-1 group-title="Детские 👶", Мультиландия
-https://stream8.cinerama.uz/1440/index.m3u8
 #EXTINF:-1 group-title="Детские 👶", Мультимания
 https://venera.movify.tv/Multimania_16_9/index.m3u8
 #EXTINF:-1 group-title="Детские 👶", NikNik
 https://hostrec.ru/live/wic2AtEFCLwsZcUkAgtZcjlYgjc.m3u8
-#EXTINF:-1 group-title="Детские 👶", Рыжий
-https://stream8.cinerama.uz/1407/index.m3u8
 #EXTINF:-1 group-title="Детские 👶", Союзмультфильмы
 http://194.26.229.213/souzmultfilm/index.m3u8
 #EXTINF:-1 group-title="Детские 👶", Тооку
 http://live-saha.cdnvideo.ru/saha/tooky/playlist.m3u8
-#EXTINF:-1 group-title="Детские 👶", Уникум
-https://stream8.cinerama.uz/1033/index.m3u8
-#EXTINF:-1 group-title="Детские 👶", В гостях у сказки
-https://stream8.cinerama.uz/1270/index.m3u8
-#EXTINF:-1 group-title="Детские 👶", Tiji
-https://stream8.cinerama.uz/1441/index.m3u8
-#EXTINF:-1 group-title="Детские 👶", Gulli Girl
-https://stream8.cinerama.uz/1445/index.m3u8
-#EXTINF:-1 group-title="Детские 👶", Капитан Фантастика
-https://stream8.cinerama.uz/1406/index.m3u8
 #EXTINF:-1 group-title="Детские 👶", Плюс минус 16
 https://media.16pm.ru/live/index.m3u8
 
