@@ -1,6 +1,6 @@
 #EXTM3U url-tvg="https://iptvx.one/EPG,http://epg.one/epg2.xml.gz,https://github.com/matthuisman/i.mjh.nz/raw/master/SamsungTVPlus/us.xml.gz,https://str-01.sunset-media.org/epg.xml"
 
-#EXTINF:-1 group-title="❄️Обновлен 16.12"
+#EXTINF:-1 group-title="❄️Обновлен 17.12"
 
 
 
@@ -875,37 +875,37 @@ http://tv.ttk.mx:9116
 #EXTINF:-1 group-title="Спорткомплекс 🏆",Футбол
 http://tv.ttk.mx:9065
 #EXTINF:-1 group-title="Спорткомплекс 🏆",Матч ТВ HD
-http://arbiter.bolshoe.tv/?path=abr2/match_tv_hd/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTYvMjAyNiA3OjU1OjUwIEFNJmhhc2hfdmFsdWU9UXJ4ckkzSjgxYnVSY3R5K0RWY0xldz09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+http://arbiter.bolshoe.tv/?path=abr2/match_tv_hd/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTcvMjAyNiA3OjUxOjIwIEFNJmhhc2hfdmFsdWU9SG9qTDFyOFlmZkJjeEY4cFhLNnBhQT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
 #EXTINF:-1 group-title="Спорткомплекс 🏆",Матч ТВ
-http://95.181.17.26/dvr02/sd2/sport/chunks.m3u8?&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTYvMjAyNiA3OjU1OjUwIEFNJmhhc2hfdmFsdWU9UXJ4ckkzSjgxYnVSY3R5K0RWY0xldz09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+http://95.181.17.26/dvr02/sd2/sport/chunks.m3u8?&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTcvMjAyNiA3OjUxOjIwIEFNJmhhc2hfdmFsdWU9SG9qTDFyOFlmZkJjeEY4cFhLNnBhQT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
 #EXTINF:-1 group-title="Спорткомплекс 🏆",Матч! Футбол 1 HD
-http://95.181.17.6/7nvenc/NTVplusfut1HD/71/fhd/chunks.m3u8?&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTYvMjAyNiA3OjU1OjUwIEFNJmhhc2hfdmFsdWU9UXJ4ckkzSjgxYnVSY3R5K0RWY0xldz09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+http://95.181.17.6/7nvenc/NTVplusfut1HD/71/fhd/chunks.m3u8?&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTcvMjAyNiA3OjUxOjIwIEFNJmhhc2hfdmFsdWU9SG9qTDFyOFlmZkJjeEY4cFhLNnBhQT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
 #EXTINF:-1 group-title="Спорткомплекс 🏆",Матч! Футбол 2 HD
-http://arbiter.bolshoe.tv/?path=abr2/NTVplusfut2HD/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTYvMjAyNiA3OjU1OjUwIEFNJmhhc2hfdmFsdWU9UXJ4ckkzSjgxYnVSY3R5K0RWY0xldz09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+http://arbiter.bolshoe.tv/?path=abr2/NTVplusfut2HD/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTcvMjAyNiA3OjUxOjIwIEFNJmhhc2hfdmFsdWU9SG9qTDFyOFlmZkJjeEY4cFhLNnBhQT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
 #EXTINF:-1 group-title="Спорткомплекс 🏆",Матч! Футбол 3 HD
-http://95.181.17.18/dvr01/sd2/NTVplusfut3HD/playlist.m3u8?&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTYvMjAyNiA3OjU1OjUwIEFNJmhhc2hfdmFsdWU9UXJ4ckkzSjgxYnVSY3R5K0RWY0xldz09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+http://95.181.17.18/dvr01/sd2/NTVplusfut3HD/playlist.m3u8?&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTcvMjAyNiA3OjUxOjIwIEFNJmhhc2hfdmFsdWU9SG9qTDFyOFlmZkJjeEY4cFhLNnBhQT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
 #EXTINF:-1 group-title="Спорткомплекс 🏆",Матч! Игра HD
-http://arbiter.bolshoe.tv/?path=abr2/sport2HD/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTYvMjAyNiA3OjU1OjUwIEFNJmhhc2hfdmFsdWU9UXJ4ckkzSjgxYnVSY3R5K0RWY0xldz09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+http://arbiter.bolshoe.tv/?path=abr2/sport2HD/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTcvMjAyNiA3OjUxOjIwIEFNJmhhc2hfdmFsdWU9SG9qTDFyOFlmZkJjeEY4cFhLNnBhQT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
 #EXTINF:-1 group-title="Спорткомплекс 🏆",Матч! Боец
-http://arbiter.bolshoe.tv/?path=abr1/boets/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTYvMjAyNiA3OjU1OjUwIEFNJmhhc2hfdmFsdWU9UXJ4ckkzSjgxYnVSY3R5K0RWY0xldz09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+http://arbiter.bolshoe.tv/?path=abr1/boets/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTcvMjAyNiA3OjUxOjIwIEFNJmhhc2hfdmFsdWU9SG9qTDFyOFlmZkJjeEY4cFhLNnBhQT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
 #EXTINF:-1 group-title="Спорткомплекс 🏆",Матч Премьер HD
-http://95.181.17.26/dvr01/hd1/NashFutHD/chunks.m3u8?&&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTYvMjAyNiA3OjU1OjUwIEFNJmhhc2hfdmFsdWU9UXJ4ckkzSjgxYnVSY3R5K0RWY0xldz09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+http://95.181.17.26/dvr01/hd1/NashFutHD/chunks.m3u8?&&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTcvMjAyNiA3OjUxOjIwIEFNJmhhc2hfdmFsdWU9SG9qTDFyOFlmZkJjeEY4cFhLNnBhQT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
 #EXTINF:-1 group-title="Спорткомплекс 🏆",Матч! Арена HD
-http://95.181.17.26/dvr02/hd1/sport1HD/playlist.m3u8?&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTYvMjAyNiA3OjU1OjUwIEFNJmhhc2hfdmFsdWU9UXJ4ckkzSjgxYnVSY3R5K0RWY0xldz09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+http://95.181.17.26/dvr02/hd1/sport1HD/playlist.m3u8?&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTcvMjAyNiA3OjUxOjIwIEFNJmhhc2hfdmFsdWU9SG9qTDFyOFlmZkJjeEY4cFhLNnBhQT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
 #EXTINF:-1 group-title="Спорткомплекс 🏆",Матч! Страна HD
-http://95.181.17.18/dvr01/sd2/ntvsport/playlist.m3u8?&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTYvMjAyNiA3OjU1OjUwIEFNJmhhc2hfdmFsdWU9UXJ4ckkzSjgxYnVSY3R5K0RWY0xldz09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+http://95.181.17.18/dvr01/sd2/ntvsport/playlist.m3u8?&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTcvMjAyNiA3OjUxOjIwIEFNJmhhc2hfdmFsdWU9SG9qTDFyOFlmZkJjeEY4cFhLNnBhQT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
 #EXTINF:-1 group-title="Спорткомплекс 🏆",KHL
-http://arbiter.bolshoe.tv/?path=streaming/khl/71/tvrec/playlist.m3u8&&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTYvMjAyNiA3OjU1OjUwIEFNJmhhc2hfdmFsdWU9UXJ4ckkzSjgxYnVSY3R5K0RWY0xldz09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+http://arbiter.bolshoe.tv/?path=streaming/khl/71/tvrec/playlist.m3u8&&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTcvMjAyNiA3OjUxOjIwIEFNJmhhc2hfdmFsdWU9SG9qTDFyOFlmZkJjeEY4cFhLNnBhQT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
 #EXTINF:-1 group-title="Спорткомплекс 🏆",KHL Prime
-http://arbiter.bolshoe.tv/?path=abr2/khlHD/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTYvMjAyNiA3OjU1OjUwIEFNJmhhc2hfdmFsdWU9UXJ4ckkzSjgxYnVSY3R5K0RWY0xldz09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+http://arbiter.bolshoe.tv/?path=abr2/khlHD/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTcvMjAyNiA3OjUxOjIwIEFNJmhhc2hfdmFsdWU9SG9qTDFyOFlmZkJjeEY4cFhLNnBhQT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
 #EXTINF:-1 group-title="Спорткомплекс 🏆",Viasat Sport
-http://arbiter.bolshoe.tv/?path=streaming/viasat_sport/71/tvrec/playlist.m3u8&&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTYvMjAyNiA3OjU1OjUwIEFNJmhhc2hfdmFsdWU9UXJ4ckkzSjgxYnVSY3R5K0RWY0xldz09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+http://arbiter.bolshoe.tv/?path=streaming/viasat_sport/71/tvrec/playlist.m3u8&&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTcvMjAyNiA3OjUxOjIwIEFNJmhhc2hfdmFsdWU9SG9qTDFyOFlmZkJjeEY4cFhLNnBhQT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
 #EXTINF:-1 group-title="Спорткомплекс 🏆",MMA-TV
-http://arbiter.bolshoe.tv/?path=abr2/sethd/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTYvMjAyNiA3OjU1OjUwIEFNJmhhc2hfdmFsdWU9UXJ4ckkzSjgxYnVSY3R5K0RWY0xldz09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+http://arbiter.bolshoe.tv/?path=abr2/sethd/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTcvMjAyNiA3OjUxOjIwIEFNJmhhc2hfdmFsdWU9SG9qTDFyOFlmZkJjeEY4cFhLNnBhQT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
 #EXTINF:-1 group-title="Спорткомплекс 🏆",Телеканал Футбол
-http://arbiter.bolshoe.tv/?path=abr1/futbol/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTYvMjAyNiA3OjU1OjUwIEFNJmhhc2hfdmFsdWU9UXJ4ckkzSjgxYnVSY3R5K0RWY0xldz09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+http://arbiter.bolshoe.tv/?path=abr1/futbol/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTcvMjAyNiA3OjUxOjIwIEFNJmhhc2hfdmFsdWU9SG9qTDFyOFlmZkJjeEY4cFhLNnBhQT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
 #EXTINF:-1 group-title="Спорткомплекс 🏆",Viasat Sport HD
-http://arbiter.bolshoe.tv/?path=abr2/viasat_sport_hd/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTYvMjAyNiA3OjU1OjUwIEFNJmhhc2hfdmFsdWU9UXJ4ckkzSjgxYnVSY3R5K0RWY0xldz09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
+http://arbiter.bolshoe.tv/?path=abr2/viasat_sport_hd/71/copy/playlist.m3u8&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTcvMjAyNiA3OjUxOjIwIEFNJmhhc2hfdmFsdWU9SG9qTDFyOFlmZkJjeEY4cFhLNnBhQT09JnZhbGlkbWludXRlcz03MjAmaWQ9Nzc3
 #EXTINF:-1 group-title="Спорткомплекс 🏆" ,1TV Sport
 https://tv.cdn.xsg.ge/gpb-2tv/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 group-title="Спорткомплекс 🏆" ,DiviSport
@@ -1630,25 +1630,25 @@ Spirt007⚽
 
 
 ngrch⚽
-#EXTINF:-1 group-title="Спорт ⚽ивные", Матч! Футбол 3
+#EXTINF:-1 group-title="Спорт ⚽", Матч! Футбол 3
 http://185.57.68.33/110/index.m3u8
-#EXTINF:-1 group-title="Спорт ⚽ивные", Волейбол
+#EXTINF:-1 group-title="Спорт ⚽", Волейбол
 https://fonbet.mediacdn.ru/live/volleyball/playlist.m3u8
-#EXTINF:-1 group-title="Спорт ⚽ивные", Eurosport 1
+#EXTINF:-1 group-title="Спорт ⚽", Eurosport 1
 http://178.134.1.158:8081/eurosport/index.m3u8
-#EXTINF:-1 group-title="Спорт ⚽ивные", Старт
+#EXTINF:-1 group-title="Спорт ⚽", Старт
 https://bl.webcaster.pro/media/playlist/api_free_fd14ed34164a52d1090e4cb9db93683f/4_79276517/480p/d33bbf3e6ac7c41524eae5d1c3d9258d/4873167902.m3u8
-#EXTINF:-1 group-title="Спорт ⚽ивные", Старт Баскет
+#EXTINF:-1 group-title="Спорт ⚽", Старт Баскет
 https://bl.webcaster.pro/media/playlist/free_621d169e5c631c638136df3cb136c5c9/33_68881676/480p/b32eaae5fbf1d2b8211543566a1d9a78/4914392769.m3u8
-#EXTINF:-1 group-title="Спорт ⚽ивные", Старт Триумф
+#EXTINF:-1 group-title="Спорт ⚽", Старт Триумф
 https://bl.webcaster.pro/media/playlist/free_672d700f2f9510be660253786e4406fe_hd/33_85479982/480p/4eaec8986e2012fb936478856fbf3b4b/4818731006.m3u8
-#EXTINF:-1 group-title="Спорт ⚽ивные", Спорт ⚽
+#EXTINF:-1 group-title="Спорт ⚽", Спорт
 http://live-3.otcnet.ru/sportivny/index.m3u8
-#EXTINF:-1 group-title="Спорт ⚽ивные", MMA
+#EXTINF:-1 group-title="Спорт ⚽", MMA
 https://streams2.sofast.tv/vglive-sk-462904/playlist.m3u8
-#EXTINF:-1 group-title="Спорт ⚽ивные", Мото Драйв
+#EXTINF:-1 group-title="Спорт ⚽", Мото Драйв
 https://stitch.teletarget.ru/vintera/motodrive/index.m3u8
-#EXTINF:-1 group-title="Спорт ⚽ивные", WWE
+#EXTINF:-1 group-title="Спорт ⚽", WWE
 https://jmp2.uk/rok-ac0caef9123a35df3b884b139340a597.m3u8
 
 
@@ -2279,6 +2279,7 @@ https://kinowalk.hopto.org/channel36774366_live
 https://kinowalk.hopto.org/paranormal404_live
 #EXTINF:-1 group-title="Кино и Сериалы 📽️", Все в одном
 https://kinowalk.hopto.org/vb-all-in-one_live
+
 
 
 
